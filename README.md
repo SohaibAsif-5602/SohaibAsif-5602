@@ -3,13 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=SohaibAsif-5602&label=Profile%20views&color=0e75b6&style=flat"%20alt="SohaibAsif-5602" /> </p>
 
-- 👀 I’m interested in Full Stack Web Development and App Development
+- 👀 I'm a Software Developer
 
-- 💞️ I’m looking to collaborate on App Development
+- 💞️ I’m looking to collaborate on Software and AI solutions.
 
 - 📫 Reach me at sohaibasif.5602@gmail.com
-
-- 🌱 I’m currently learning **Flutter** and **Web Development**
 
 - 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/sohaib-asif-97a541292/](https://www.linkedin.com/in/sohaib-asif-97a541292/)
 - 
